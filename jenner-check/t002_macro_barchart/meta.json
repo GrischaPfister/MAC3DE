@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_barchart",
+  "source_file": "barchart.sas",
+  "source_blob_sha": "f9ad8d72a572b4d8bc01ff806ac8f25aedf43668",
+  "source_commit": "9be489bbea132b76e765133c33edfdfdcd8fea07",
+  "notes": "The barchart macro definition unmodified, plus two caller lines using sashelp.class."
+}
