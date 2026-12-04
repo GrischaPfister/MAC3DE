@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_print_class",
+  "source_file": "test.sas",
+  "source_blob_sha": "3314a2253bc2365f43cbfa91647588e825ff4038",
+  "source_commit": "9be489bbea132b76e765133c33edfdfdcd8fea07",
+  "notes": "Unmodified PROC PRINT of sashelp.class."
+}

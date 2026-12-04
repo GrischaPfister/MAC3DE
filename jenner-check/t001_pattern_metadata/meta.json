@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pattern_metadata",
+  "source_file": "patternMetadata.sas",
+  "source_blob_sha": "361136a4caf9c50ef3e5204d64775ea11ac3eaa0",
+  "source_commit": "9be489bbea132b76e765133c33edfdfdcd8fea07",
+  "notes": "Creates the Work.Colors pattern-group metadata table; script is the unmodified file."
+}
